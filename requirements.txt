@@ -1,0 +1,8 @@
+dash
+pandas
+plotly
+openpyxl
+python-pptx
+kaleido
+tabula-py
+streamlit
